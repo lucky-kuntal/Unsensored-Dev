@@ -1,0 +1,134 @@
+name: Release — Android ARM64 & Windows x64
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.47.5'
+          channel: 'stable'
+          cache: true
+      - run: flutter pub get
+      - run: flutter analyze --no-fatal-infos
+      - run: flutter test
+
+  android_release:
+    needs: verify
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.47.5'
+          channel: 'stable'
+          cache: true
+      - run: flutter pub get
+      - run: flutter build apk --release --split-per-abi --target-platform android-arm64
+      - name: Prepare checksums
+        run: |
+          mkdir -p dist
+          cp build/app/outputs/flutter-apk/app-arm64-v8a-release.apk dist/
+          (cd dist && sha256sum app-arm64-v8a-release.apk > app-arm64-v8a-release.apk.sha256)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-android-arm64
+          path: dist/*
+
+  windows_release:
+    needs: verify
+    runs-on: windows-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        variant:
+          - name: vulkan-cpu
+            enable_cuda: false
+          - name: cuda12
+            enable_cuda: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.47.5'
+          channel: 'stable'
+          cache: true
+      - shell: pwsh
+        run: |
+          if ("${{ matrix.variant.enable_cuda }}" -eq "true") {
+            .\scripts\enable_cuda_build.ps1 -Mode enable
+          }
+      - run: flutter config --enable-windows-desktop
+      - run: flutter pub get
+      - run: flutter build windows --release
+      - name: Package portable ZIP & optional EXE installer
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path dist | Out-Null
+          $zip = "dist\unsensored-dev-windows-x64-${{ matrix.variant.name }}.zip"
+          if (Get-Command 7z -ErrorAction SilentlyContinue) {
+            & 7z a -tzip $zip ".\build\windows\x64\runner\Release\*"
+          } else {
+            Compress-Archive -Path "build\windows\x64\runner\Release\*" -DestinationPath $zip -Force
+          }
+          $hash = (Get-FileHash $zip -Algorithm SHA256).Hash.ToLower()
+          "$hash  unsensored-dev-windows-x64-${{ matrix.variant.name }}.zip" | Set-Content -Path "$zip.sha256" -Encoding ASCII
+
+          if ("${{ matrix.variant.enable_cuda }}" -eq "false") {
+            $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+            if (-not (Test-Path $iscc) -and (Get-Command choco -ErrorAction SilentlyContinue)) {
+              choco install innosetup -y --no-progress | Out-Null
+            }
+            if (Test-Path $iscc) {
+              & $iscc ".\scripts\windows_installer.iss"
+              $exe = "dist\unsensored-dev-windows-x64-vulkan-setup.exe"
+              if (Test-Path $exe) {
+                $exeHash = (Get-FileHash $exe -Algorithm SHA256).Hash.ToLower()
+                "$exeHash  unsensored-dev-windows-x64-vulkan-setup.exe" | Set-Content -Path "$exe.sha256" -Encoding ASCII
+              }
+            }
+          }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-windows-${{ matrix.variant.name }}
+          path: dist/*
+
+  publish_github_release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [android_release, windows_release]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: all-dist
+          merge-multiple: true
+      - name: Attach SBOM & Combine SHA-256 Checksums
+        shell: bash
+        run: |
+          cp releases/SBOM.spdx.json all-dist/SBOM.spdx.json
+          cd all-dist
+          shopt -s nullglob
+          files=( *.apk *.zip *.exe )
+          if [ ${#files[@]} -gt 0 ]; then
+            sha256sum "${files[@]}" > SHA256SUMS.txt
+          fi
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: all-dist/*
+          overwrite_files: true
+          generate_release_notes: true

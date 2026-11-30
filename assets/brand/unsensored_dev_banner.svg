@@ -1,0 +1,59 @@
+<svg width="1280" height="360" viewBox="0 0 1280 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bannerBg" x1="0" y1="0" x2="1280" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0D0C12"/>
+      <stop offset="0.5" stop-color="#07070A"/>
+      <stop offset="1" stop-color="#040406"/>
+    </linearGradient>
+    <radialGradient id="bannerGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(230 180) scale(360 220)">
+      <stop offset="0" stop-color="#F43F5E" stop-opacity="0.22"/>
+      <stop offset="0.6" stop-color="#BE123C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#040406" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="iconTile" x1="180" y1="68" x2="180" y2="292" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1E1B24"/>
+      <stop offset="1" stop-color="#09080D"/>
+    </linearGradient>
+    <linearGradient id="silverArcB" x1="110" y1="115" x2="220" y2="245" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.5" stop-color="#E4E4E7"/>
+      <stop offset="1" stop-color="#71717A"/>
+    </linearGradient>
+    <linearGradient id="rubyArcB" x1="160" y1="115" x2="250" y2="245" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FDA4AF"/>
+      <stop offset="0.45" stop-color="#F43F5E"/>
+      <stop offset="1" stop-color="#BE123C"/>
+    </linearGradient>
+    <linearGradient id="bannerRim" x1="0" y1="0" x2="1280" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#FB7185" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="1276" height="356" rx="28" fill="url(#bannerBg)" stroke="url(#bannerRim)" stroke-width="2"/>
+  <rect x="2" y="2" width="1276" height="356" rx="28" fill="url(#bannerGlow)"/>
+
+  <!-- Icon Emblem -->
+  <rect x="76" y="68" width="224" height="224" rx="52" fill="url(#iconTile)" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+  <circle cx="188" cy="180" r="76" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1.5"/>
+  <path d="M188 235 C157.624 235 133 210.376 133 180 C133 149.624 157.624 125 188 125" stroke="url(#silverArcB)" stroke-width="14.5" stroke-linecap="round"/>
+  <path d="M211 130 C230.2 139.2 243 158.1 243 180 C243 201.9 230.2 220.8 211 230" stroke="url(#rubyArcB)" stroke-width="14.5" stroke-linecap="round"/>
+  <rect x="165" y="157" width="46" height="46" rx="13" fill="#0D0A10" stroke="url(#rubyArcB)" stroke-width="3.2"/>
+  <path d="M180 171 L171 180 L180 189 M196 171 L205 180 L196 189" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="188" cy="180" r="3.4" fill="#FDA4AF"/>
+
+  <!-- Wordmark Copy -->
+  <text x="348" y="162" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="60" font-weight="700" letter-spacing="-1.8">Unsensored Dev</text>
+  <text x="350" y="212" fill="#A1A1AA" font-family="Inter, Segoe UI, sans-serif" font-size="23" font-weight="500" letter-spacing="-0.2">Cross-Platform Local AI Studio — LLM, Diffusion &amp; LoRA Engine</text>
+
+  <!-- Subtle Platform Pills -->
+  <rect x="350" y="242" width="176" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <text x="438" y="266" text-anchor="middle" fill="#E4E4E7" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="600">Android ARM64</text>
+
+  <rect x="540" y="242" width="200" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <text x="640" y="266" text-anchor="middle" fill="#E4E4E7" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="600">Windows 10/11 CUDA</text>
+
+  <rect x="754" y="242" width="224" height="38" rx="19" fill="#F43F5E" fill-opacity="0.14" stroke="#FB7185" stroke-opacity="0.35"/>
+  <text x="866" y="266" text-anchor="middle" fill="#FDA4AF" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="600">Offline-First Architecture</text>
+</svg>

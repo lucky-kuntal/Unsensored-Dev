@@ -1,0 +1,36 @@
+name: Model Compatibility Report
+description: Share measured load/inference stability and tokens/sec for an LLM or diffusion checkpoint
+title: "[Model Compat]: "
+labels: ["compatibility", "benchmarks"]
+body:
+  - type: input
+    id: model_name
+    attributes:
+      label: Model Name & Quantization
+      placeholder: e.g., Qwen3 4B Q4_K_M / LCM DreamShaper v8 Q5_1
+    validations:
+      required: true
+  - type: input
+    id: device_info
+    attributes:
+      label: Device, OS & GPU/SoC
+      placeholder: e.g., Dimensity 7400 (12 GB) or Ryzen 5 8645HS + RTX 3050 6GB
+    validations:
+      required: true
+  - type: dropdown
+    id: backend
+    attributes:
+      label: Active Compute Backend
+      options:
+        - CPU
+        - Vulkan
+        - CUDA
+        - OpenCL
+    validations:
+      required: true
+  - type: textarea
+    id: metrics
+    attributes:
+      label: Measured Output (Load ms, TTFT ms, tok/s or step sec)
+    validations:
+      required: true

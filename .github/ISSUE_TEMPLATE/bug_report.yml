@@ -1,0 +1,44 @@
+name: Bug Report
+description: Report a crash, build failure, inference error, or UI regression in Unsensored Dev
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting an issue with **Unsensored Dev**. Please attach a sanitized diagnostic report (Settings -> Performance Monitor -> Export Sanitized Diagnostic Report) without pasting personal prompts or chats.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Target Platform
+      options:
+        - Android ARM64
+        - Windows 10/11 x64 (Vulkan)
+        - Windows 10/11 x64 (CUDA 12)
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Device / CPU / GPU / RAM
+      placeholder: e.g., Motorola Edge 60 Fusion (12 GB) or RTX 3050 6GB + 16 GB RAM
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model File & Backend Selected
+      placeholder: e.g., SDXS-512 Q8_0 (CPU) or Gemma 3 4B Q4_K_M (CUDA)
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of expected vs. actual behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Sanitized Diagnostic JSON (optional)
+      render: json

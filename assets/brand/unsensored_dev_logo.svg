@@ -1,0 +1,81 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg3" x1="512" y1="24" x2="512" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1A181E"/>
+      <stop offset="0.5" stop-color="#0B0A0F"/>
+      <stop offset="1" stop-color="#040406"/>
+    </linearGradient>
+
+    <radialGradient id="aura3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(512 512) rotate(90) scale(420)">
+      <stop offset="0" stop-color="#FB7185" stop-opacity="0.24"/>
+      <stop offset="0.6" stop-color="#E11D48" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#040406" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="rim3" x1="120" y1="80" x2="904" y2="944" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="0.48" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#FB7185" stop-opacity="0.25"/>
+    </linearGradient>
+
+    <linearGradient id="silverOrbit3" x1="240" y1="260" x2="620" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.5" stop-color="#E4E4E7"/>
+      <stop offset="1" stop-color="#71717A"/>
+    </linearGradient>
+
+    <linearGradient id="crimsonGlass3" x1="420" y1="260" x2="780" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FDA4AF"/>
+      <stop offset="0.45" stop-color="#F43F5E"/>
+      <stop offset="1" stop-color="#BE123C"/>
+    </linearGradient>
+
+    <filter id="drop3" x="180" y="180" width="664" height="664" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000000" flood-opacity="0.68"/>
+    </filter>
+  </defs>
+
+  <rect x="24" y="24" width="976" height="976" rx="224" fill="url(#bg3)"/>
+  <rect x="24" y="24" width="976" height="976" rx="224" fill="url(#aura3)"/>
+  <rect x="25.5" y="25.5" width="973" height="973" rx="222.5" stroke="url(#rim3)" stroke-width="3"/>
+
+  <circle cx="512" cy="512" r="328" stroke="#FFFFFF" stroke-opacity="0.065" stroke-width="2"/>
+
+  <g filter="url(#drop3)">
+    <!-- Outer Platinum Open-Ring Arc (Left / Bottom-Left Sweep) -->
+    <path
+      d="M512 752 C379.452 752 272 644.548 272 512 C272 379.452 379.452 272 512 272"
+      stroke="url(#silverOrbit3)"
+      stroke-width="62"
+      stroke-linecap="round"
+    />
+
+    <!-- Opposite Interlocking Crimson-Coral Arc (Right / Bottom-Right Sweep) -->
+    <path
+      d="M614 295 C696.4 334.2 752 416.8 752 512 C752 607.2 696.4 689.8 614 729"
+      stroke="url(#crimsonGlass3)"
+      stroke-width="62"
+      stroke-linecap="round"
+    />
+
+    <!-- Precision Centered Optical Glass Node & Terminal Brackets ('<>') -->
+    <rect
+      x="414"
+      y="414"
+      width="196"
+      height="196"
+      rx="58"
+      fill="#0D0A10"
+      stroke="url(#crimsonGlass3)"
+      stroke-width="14"
+    />
+    <path
+      d="M480 472 L442 512 L480 552 M544 472 L582 512 L544 552"
+      stroke="#FFFFFF"
+      stroke-width="18"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <circle cx="512" cy="512" r="14" fill="#FDA4AF"/>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+Required Notice: Copyright 2026 Lucky Kuntal (https://github.com/lucky-kuntal/Unsensored-Dev)
+
+# Unsensored Dev — Licensing & Attribution Notice
+
+## Source-Available Non-Commercial License
+Original Unsensored Dev platform additions, architecture refactoring, Windows desktop
+integration, native hardware telemetry adapters, diffusion Studio enhancements,
+Training Studio, design system, Concept C visual identity, documentation, and the
+integrated Unsensored Dev distribution are licensed under the:
+
+**PolyForm Noncommercial License 1.0.0**
+https://polyformproject.org/licenses/noncommercial/1.0.0
+See the full verbatim license text in [LICENSE](LICENSE).
+
+> Note on Terminology: PolyForm Noncommercial License 1.0.0 is a **source-available,
+> non-commercial** license rather than an Open Source Initiative (OSI)-approved
+> open-source license, because it restricts use to non-commercial purposes, personal
+> research/testing/hobby projects, and non-commercial organizations.
+>
+> For commercial licensing inquiries, contact Lucky Kuntal via
+> https://github.com/lucky-kuntal/Unsensored-Dev.
+
+## Upstream Base Attribution (MIT License)
+Portions of the initial application scaffold originate from:
+- **Uncensored-Local-AI-Multiplatform** by `techjarves`
+  https://github.com/techjarves/Uncensored-Local-AI-Multiplatform
+  Declared upstream license: **MIT License**.
+
+Those pre-existing upstream components remain usable under their original MIT terms
+with upstream copyright preserved, while original Unsensored Dev contributions by
+Lucky Kuntal and the integrated platform distribution are governed by PolyForm
+Noncommercial License 1.0.0 alongside the applicable third-party open-source
+licenses listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## Third-Party Native Runtimes & Model Checkpoints
+- Native inference backends (`llama.cpp`, `stable-diffusion.cpp`) and Dart wrappers
+  (`llamadart`) are permissive open-source software (MIT) used cleanly under their
+  respective license terms. No GPL or AGPL runtime dependencies are linked.
+- Downloaded GGUF language models, Safetensors/GGUF diffusion checkpoints, upscaler
+  weights, and user-supplied datasets are governed by their respective upstream model
+  licenses (e.g., Apache-2.0, MIT, CreativeML Open RAIL-M, Llama Community License,
+  Gemma Terms of Use). Unsensored Dev downloads public user-selected checkpoints
+  only on explicit user action and enforces SHA-256 verification where declared.

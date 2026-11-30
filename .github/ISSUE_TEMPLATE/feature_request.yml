@@ -1,0 +1,23 @@
+name: Feature Request
+description: Propose a new local engine capability, UI improvement, or workflow
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Describe the feature and how it benefits local-first AI workflows.
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Platform Scope
+      options:
+        - Both Android & Windows
+        - Windows Desktop Only
+        - Android Only
+        - Local API / Docs / CI
+    validations:
+      required: true

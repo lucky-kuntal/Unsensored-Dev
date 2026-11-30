@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="1024"
+    android:viewportHeight="1024">
+    <group
+        android:pivotX="512"
+        android:pivotY="512"
+        android:scaleX="0.78"
+        android:scaleY="0.78">
+        <!-- Subtle outer machined dial -->
+        <path
+            android:pathData="M512,184 A328,328 0 1,1 511.9,184 Z"
+            android:strokeColor="#12FFFFFF"
+            android:strokeWidth="2" />
+
+        <!-- Platinum Left Orbital Arc -->
+        <path
+            android:pathData="M512,752 C379.452,752 272,644.548 272,512 C272,379.452 379.452,272 512,272"
+            android:strokeLineCap="round"
+            android:strokeWidth="62">
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:startX="240"
+                    android:startY="260"
+                    android:endX="620"
+                    android:endY="760"
+                    android:type="linear">
+                    <item android:color="#FFFFFFFF" android:offset="0.0" />
+                    <item android:color="#FFE4E4E7" android:offset="0.5" />
+                    <item android:color="#FF71717A" android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Ruby-Coral Right Orbital Arc -->
+        <path
+            android:pathData="M614,295 C696.4,334.2 752,416.8 752,512 C752,607.2 696.4,689.8 614,729"
+            android:strokeLineCap="round"
+            android:strokeWidth="62">
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:startX="420"
+                    android:startY="260"
+                    android:endX="780"
+                    android:endY="760"
+                    android:type="linear">
+                    <item android:color="#FFFDA4AF" android:offset="0.0" />
+                    <item android:color="#FFF43F5E" android:offset="0.45" />
+                    <item android:color="#FFBE123C" android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Center Chamber Rounded Square -->
+        <path
+            android:fillColor="#FF0D0A10"
+            android:pathData="M472,414 H552 A58,58 0 0,1 610,472 V552 A58,58 0 0,1 552,610 H472 A58,58 0 0,1 414,552 V472 A58,58 0 0,1 472,414 Z"
+            android:strokeWidth="14">
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:startX="414"
+                    android:startY="414"
+                    android:endX="610"
+                    android:endY="610"
+                    android:type="linear">
+                    <item android:color="#FFFDA4AF" android:offset="0.0" />
+                    <item android:color="#FFF43F5E" android:offset="0.5" />
+                    <item android:color="#FFBE123C" android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Developer Chevrons (< >) -->
+        <path
+            android:pathData="M480,472 L442,512 L480,552 M544,472 L582,512 L544,552"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeWidth="18" />
+
+        <!-- Coral Neural Node -->
+        <path
+            android:fillColor="#FFFDA4AF"
+            android:pathData="M512,498 A14,14 0 1,1 511.9,498 Z" />
+    </group>
+</vector>

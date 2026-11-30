@@ -1,0 +1,28 @@
+# Dependencies
+.pub/
+.buildlog
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+
+# Build outputs
+build/
+.dart_tool/
+*.apk
+*.aab
+*.idsig
+*.part
+windows/flutter/ephemeral/
+linux/flutter/ephemeral/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs & temporary diagnostics
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db

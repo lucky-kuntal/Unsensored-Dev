@@ -1,0 +1,1035 @@
+﻿{
+    "spdxVersion":  "SPDX-2.3",
+    "dataLicense":  "CC0-1.0",
+    "SPDXID":  "SPDXRef-DOCUMENT",
+    "name":  "Unsensored Dev v1.2.0+3 SBOM",
+    "documentNamespace":  "https://github.com/lucky-kuntal/Unsensored-Dev/spdx/v1.2.0",
+    "creationInfo":  {
+                         "created":  "2026-11-30T15:08:05Z",
+                         "creators":  [
+                                          "Tool: Unsensored-Dev-SBOM-Generator",
+                                          "Person: Lucky Kuntal (lucky-kuntal)"
+                                      ]
+                     },
+    "packages":  [
+                     {
+                         "name":  "Unsensored Dev",
+                         "SPDXID":  "SPDXRef-RootPackage",
+                         "versionInfo":  "1.2.0+3",
+                         "downloadLocation":  "https://github.com/lucky-kuntal/Unsensored-Dev",
+                         "licenseConcluded":  "LicenseRef-PolyForm-Noncommercial-1.0.0",
+                         "licenseDeclared":  "LicenseRef-PolyForm-Noncommercial-1.0.0",
+                         "supplier":  "Person: Lucky Kuntal (lucky-kuntal)"
+                     },
+                     {
+                         "name":  "llama.cpp",
+                         "SPDXID":  "SPDXRef-Native-llama-cpp",
+                         "versionInfo":  "bundled-via-llamadart-0.23.1",
+                         "downloadLocation":  "https://github.com/ggml-org/llama.cpp",
+                         "licenseConcluded":  "MIT",
+                         "licenseDeclared":  "MIT",
+                         "supplier":  "Organization: ggml-org"
+                     },
+                     {
+                         "name":  "stable-diffusion.cpp",
+                         "SPDXID":  "SPDXRef-Native-sd-cpp",
+                         "versionInfo":  "bundled-via-llamadart-0.23.1",
+                         "downloadLocation":  "https://github.com/leejet/stable-diffusion.cpp",
+                         "licenseConcluded":  "MIT",
+                         "licenseDeclared":  "MIT",
+                         "supplier":  "Person: leejet"
+                     },
+                     {
+                         "name":  "_fe_analyzer_shared",
+                         "SPDXID":  "SPDXRef-Dart--fe-analyzer-shared",
+                         "versionInfo":  "67.0.0",
+                         "downloadLocation":  "https://pub.dev/packages/_fe_analyzer_shared/versions/67.0.0",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "analyzer",
+                         "SPDXID":  "SPDXRef-Dart-analyzer",
+                         "versionInfo":  "6.4.1",
+                         "downloadLocation":  "https://pub.dev/packages/analyzer/versions/6.4.1",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "archive",
+                         "SPDXID":  "SPDXRef-Dart-archive",
+                         "versionInfo":  "4.7.1",
+                         "downloadLocation":  "https://pub.dev/packages/archive/versions/4.7.1",
+                         "licenseConcluded":  "MIT",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "args",
+                         "SPDXID":  "SPDXRef-Dart-args",
+                         "versionInfo":  "2.7.0",
+                         "downloadLocation":  "https://pub.dev/packages/args/versions/2.7.0",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "async",
+                         "SPDXID":  "SPDXRef-Dart-async",
+                         "versionInfo":  "2.13.1",
+                         "downloadLocation":  "https://pub.dev/packages/async/versions/2.13.1",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "boolean_selector",
+                         "SPDXID":  "SPDXRef-Dart-boolean-selector",
+                         "versionInfo":  "2.1.2",
+                         "downloadLocation":  "https://pub.dev/packages/boolean_selector/versions/2.1.2",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "build",
+                         "SPDXID":  "SPDXRef-Dart-build",
+                         "versionInfo":  "2.4.1",
+                         "downloadLocation":  "https://pub.dev/packages/build/versions/2.4.1",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "build_config",
+                         "SPDXID":  "SPDXRef-Dart-build-config",
+                         "versionInfo":  "1.1.2",
+                         "downloadLocation":  "https://pub.dev/packages/build_config/versions/1.1.2",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "build_daemon",
+                         "SPDXID":  "SPDXRef-Dart-build-daemon",
+                         "versionInfo":  "4.1.1",
+                         "downloadLocation":  "https://pub.dev/packages/build_daemon/versions/4.1.1",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "build_resolvers",
+                         "SPDXID":  "SPDXRef-Dart-build-resolvers",
+                         "versionInfo":  "2.4.2",
+                         "downloadLocation":  "https://pub.dev/packages/build_resolvers/versions/2.4.2",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "build_runner",
+                         "SPDXID":  "SPDXRef-Dart-build-runner",
+                         "versionInfo":  "2.4.13",
+                         "downloadLocation":  "https://pub.dev/packages/build_runner/versions/2.4.13",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "build_runner_core",
+                         "SPDXID":  "SPDXRef-Dart-build-runner-core",
+                         "versionInfo":  "7.3.2",
+                         "downloadLocation":  "https://pub.dev/packages/build_runner_core/versions/7.3.2",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "built_collection",
+                         "SPDXID":  "SPDXRef-Dart-built-collection",
+                         "versionInfo":  "5.1.1",
+                         "downloadLocation":  "https://pub.dev/packages/built_collection/versions/5.1.1",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "built_value",
+                         "SPDXID":  "SPDXRef-Dart-built-value",
+                         "versionInfo":  "8.12.5",
+                         "downloadLocation":  "https://pub.dev/packages/built_value/versions/8.12.5",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "characters",
+                         "SPDXID":  "SPDXRef-Dart-characters",
+                         "versionInfo":  "1.4.1",
+                         "downloadLocation":  "https://pub.dev/packages/characters/versions/1.4.1",
+                         "licenseConcluded":  "BSD-3-Clause",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "checked_yaml",
+                         "SPDXID":  "SPDXRef-Dart-checked-yaml",
+                         "versionInfo":  "2.0.4",
+                         "downloadLocation":  "https://pub.dev/packages/checked_yaml/versions/2.0.4",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "clock",
+                         "SPDXID":  "SPDXRef-Dart-clock",
+                         "versionInfo":  "1.1.2",
+                         "downloadLocation":  "https://pub.dev/packages/clock/versions/1.1.2",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "code_assets",
+                         "SPDXID":  "SPDXRef-Dart-code-assets",
+                         "versionInfo":  "1.0.0",
+                         "downloadLocation":  "https://pub.dev/packages/code_assets/versions/1.0.0",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "code_builder",
+                         "SPDXID":  "SPDXRef-Dart-code-builder",
+                         "versionInfo":  "4.11.1",
+                         "downloadLocation":  "https://pub.dev/packages/code_builder/versions/4.11.1",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "collection",
+                         "SPDXID":  "SPDXRef-Dart-collection",
+                         "versionInfo":  "1.19.1",
+                         "downloadLocation":  "https://pub.dev/packages/collection/versions/1.19.1",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "convert",
+                         "SPDXID":  "SPDXRef-Dart-convert",
+                         "versionInfo":  "3.1.2",
+                         "downloadLocation":  "https://pub.dev/packages/convert/versions/3.1.2",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "cross_file",
+                         "SPDXID":  "SPDXRef-Dart-cross-file",
+                         "versionInfo":  "0.3.5+2",
+                         "downloadLocation":  "https://pub.dev/packages/cross_file/versions/0.3.5+2",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "crypto",
+                         "SPDXID":  "SPDXRef-Dart-crypto",
+                         "versionInfo":  "3.0.7",
+                         "downloadLocation":  "https://pub.dev/packages/crypto/versions/3.0.7",
+                         "licenseConcluded":  "BSD-3-Clause",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "cupertino_icons",
+                         "SPDXID":  "SPDXRef-Dart-cupertino-icons",
+                         "versionInfo":  "1.0.9",
+                         "downloadLocation":  "https://pub.dev/packages/cupertino_icons/versions/1.0.9",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "dart_style",
+                         "SPDXID":  "SPDXRef-Dart-dart-style",
+                         "versionInfo":  "2.3.6",
+                         "downloadLocation":  "https://pub.dev/packages/dart_style/versions/2.3.6",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "dbus",
+                         "SPDXID":  "SPDXRef-Dart-dbus",
+                         "versionInfo":  "0.7.12",
+                         "downloadLocation":  "https://pub.dev/packages/dbus/versions/0.7.12",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "dinja",
+                         "SPDXID":  "SPDXRef-Dart-dinja",
+                         "versionInfo":  "1.3.2",
+                         "downloadLocation":  "https://pub.dev/packages/dinja/versions/1.3.2",
+                         "licenseConcluded":  "MIT",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "disable_battery_optimization",
+                         "SPDXID":  "SPDXRef-Dart-disable-battery-optimization",
+                         "versionInfo":  "1.1.2",
+                         "downloadLocation":  "https://pub.dev/packages/disable_battery_optimization/versions/1.1.2",
+                         "licenseConcluded":  "MIT",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "fake_async",
+                         "SPDXID":  "SPDXRef-Dart-fake-async",
+                         "versionInfo":  "1.3.3",
+                         "downloadLocation":  "https://pub.dev/packages/fake_async/versions/1.3.3",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "ffi",
+                         "SPDXID":  "SPDXRef-Dart-ffi",
+                         "versionInfo":  "2.2.0",
+                         "downloadLocation":  "https://pub.dev/packages/ffi/versions/2.2.0",
+                         "licenseConcluded":  "BSD-3-Clause",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "file",
+                         "SPDXID":  "SPDXRef-Dart-file",
+                         "versionInfo":  "7.0.1",
+                         "downloadLocation":  "https://pub.dev/packages/file/versions/7.0.1",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "file_picker",
+                         "SPDXID":  "SPDXRef-Dart-file-picker",
+                         "versionInfo":  "8.3.7",
+                         "downloadLocation":  "https://pub.dev/packages/file_picker/versions/8.3.7",
+                         "licenseConcluded":  "MIT",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "fixnum",
+                         "SPDXID":  "SPDXRef-Dart-fixnum",
+                         "versionInfo":  "1.1.1",
+                         "downloadLocation":  "https://pub.dev/packages/fixnum/versions/1.1.1",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "flutter",
+                         "SPDXID":  "SPDXRef-Dart-flutter",
+                         "versionInfo":  "sdk",
+                         "downloadLocation":  "NOASSERTION",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "flutter_animate",
+                         "SPDXID":  "SPDXRef-Dart-flutter-animate",
+                         "versionInfo":  "4.5.2",
+                         "downloadLocation":  "https://pub.dev/packages/flutter_animate/versions/4.5.2",
+                         "licenseConcluded":  "BSD-3-Clause",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "flutter_foreground_task",
+                         "SPDXID":  "SPDXRef-Dart-flutter-foreground-task",
+                         "versionInfo":  "9.2.2",
+                         "downloadLocation":  "https://pub.dev/packages/flutter_foreground_task/versions/9.2.2",
+                         "licenseConcluded":  "MIT",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "flutter_lints",
+                         "SPDXID":  "SPDXRef-Dart-flutter-lints",
+                         "versionInfo":  "6.0.0",
+                         "downloadLocation":  "https://pub.dev/packages/flutter_lints/versions/6.0.0",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "flutter_markdown",
+                         "SPDXID":  "SPDXRef-Dart-flutter-markdown",
+                         "versionInfo":  "0.7.7+1",
+                         "downloadLocation":  "https://pub.dev/packages/flutter_markdown/versions/0.7.7+1",
+                         "licenseConcluded":  "BSD-3-Clause",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "flutter_plugin_android_lifecycle",
+                         "SPDXID":  "SPDXRef-Dart-flutter-plugin-android-lifecycle",
+                         "versionInfo":  "2.0.34",
+                         "downloadLocation":  "https://pub.dev/packages/flutter_plugin_android_lifecycle/versions/2.0.34",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "flutter_shaders",
+                         "SPDXID":  "SPDXRef-Dart-flutter-shaders",
+                         "versionInfo":  "0.1.3",
+                         "downloadLocation":  "https://pub.dev/packages/flutter_shaders/versions/0.1.3",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "flutter_test",
+                         "SPDXID":  "SPDXRef-Dart-flutter-test",
+                         "versionInfo":  "sdk",
+                         "downloadLocation":  "NOASSERTION",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "flutter_web_plugins",
+                         "SPDXID":  "SPDXRef-Dart-flutter-web-plugins",
+                         "versionInfo":  "sdk",
+                         "downloadLocation":  "NOASSERTION",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "frontend_server_client",
+                         "SPDXID":  "SPDXRef-Dart-frontend-server-client",
+                         "versionInfo":  "4.0.0",
+                         "downloadLocation":  "https://pub.dev/packages/frontend_server_client/versions/4.0.0",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "get",
+                         "SPDXID":  "SPDXRef-Dart-get",
+                         "versionInfo":  "4.7.3",
+                         "downloadLocation":  "https://pub.dev/packages/get/versions/4.7.3",
+                         "licenseConcluded":  "MIT",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "glob",
+                         "SPDXID":  "SPDXRef-Dart-glob",
+                         "versionInfo":  "2.1.3",
+                         "downloadLocation":  "https://pub.dev/packages/glob/versions/2.1.3",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "google_fonts",
+                         "SPDXID":  "SPDXRef-Dart-google-fonts",
+                         "versionInfo":  "6.3.3",
+                         "downloadLocation":  "https://pub.dev/packages/google_fonts/versions/6.3.3",
+                         "licenseConcluded":  "BSD-3-Clause",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "graphs",
+                         "SPDXID":  "SPDXRef-Dart-graphs",
+                         "versionInfo":  "2.3.2",
+                         "downloadLocation":  "https://pub.dev/packages/graphs/versions/2.3.2",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "hive",
+                         "SPDXID":  "SPDXRef-Dart-hive",
+                         "versionInfo":  "2.2.3",
+                         "downloadLocation":  "https://pub.dev/packages/hive/versions/2.2.3",
+                         "licenseConcluded":  "Apache-2.0",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "hive_flutter",
+                         "SPDXID":  "SPDXRef-Dart-hive-flutter",
+                         "versionInfo":  "1.1.0",
+                         "downloadLocation":  "https://pub.dev/packages/hive_flutter/versions/1.1.0",
+                         "licenseConcluded":  "Apache-2.0",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "hive_generator",
+                         "SPDXID":  "SPDXRef-Dart-hive-generator",
+                         "versionInfo":  "2.0.1",
+                         "downloadLocation":  "https://pub.dev/packages/hive_generator/versions/2.0.1",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "hooks",
+                         "SPDXID":  "SPDXRef-Dart-hooks",
+                         "versionInfo":  "1.0.2",
+                         "downloadLocation":  "https://pub.dev/packages/hooks/versions/1.0.2",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "http",
+                         "SPDXID":  "SPDXRef-Dart-http",
+                         "versionInfo":  "1.6.0",
+                         "downloadLocation":  "https://pub.dev/packages/http/versions/1.6.0",
+                         "licenseConcluded":  "BSD-3-Clause",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "http_multi_server",
+                         "SPDXID":  "SPDXRef-Dart-http-multi-server",
+                         "versionInfo":  "3.2.2",
+                         "downloadLocation":  "https://pub.dev/packages/http_multi_server/versions/3.2.2",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "http_parser",
+                         "SPDXID":  "SPDXRef-Dart-http-parser",
+                         "versionInfo":  "4.1.2",
+                         "downloadLocation":  "https://pub.dev/packages/http_parser/versions/4.1.2",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "image",
+                         "SPDXID":  "SPDXRef-Dart-image",
+                         "versionInfo":  "4.13.1",
+                         "downloadLocation":  "https://pub.dev/packages/image/versions/4.13.1",
+                         "licenseConcluded":  "MIT",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "io",
+                         "SPDXID":  "SPDXRef-Dart-io",
+                         "versionInfo":  "1.0.5",
+                         "downloadLocation":  "https://pub.dev/packages/io/versions/1.0.5",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "jni",
+                         "SPDXID":  "SPDXRef-Dart-jni",
+                         "versionInfo":  "1.0.0",
+                         "downloadLocation":  "https://pub.dev/packages/jni/versions/1.0.0",
+                         "licenseConcluded":  "BSD-3-Clause",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "jni_flutter",
+                         "SPDXID":  "SPDXRef-Dart-jni-flutter",
+                         "versionInfo":  "1.0.1",
+                         "downloadLocation":  "https://pub.dev/packages/jni_flutter/versions/1.0.1",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "js",
+                         "SPDXID":  "SPDXRef-Dart-js",
+                         "versionInfo":  "0.7.2",
+                         "downloadLocation":  "https://pub.dev/packages/js/versions/0.7.2",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "json_annotation",
+                         "SPDXID":  "SPDXRef-Dart-json-annotation",
+                         "versionInfo":  "4.11.0",
+                         "downloadLocation":  "https://pub.dev/packages/json_annotation/versions/4.11.0",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "leak_tracker",
+                         "SPDXID":  "SPDXRef-Dart-leak-tracker",
+                         "versionInfo":  "11.0.2",
+                         "downloadLocation":  "https://pub.dev/packages/leak_tracker/versions/11.0.2",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "leak_tracker_flutter_testing",
+                         "SPDXID":  "SPDXRef-Dart-leak-tracker-flutter-testing",
+                         "versionInfo":  "3.0.10",
+                         "downloadLocation":  "https://pub.dev/packages/leak_tracker_flutter_testing/versions/3.0.10",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "leak_tracker_testing",
+                         "SPDXID":  "SPDXRef-Dart-leak-tracker-testing",
+                         "versionInfo":  "3.0.2",
+                         "downloadLocation":  "https://pub.dev/packages/leak_tracker_testing/versions/3.0.2",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "lints",
+                         "SPDXID":  "SPDXRef-Dart-lints",
+                         "versionInfo":  "6.1.0",
+                         "downloadLocation":  "https://pub.dev/packages/lints/versions/6.1.0",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "llamadart",
+                         "SPDXID":  "SPDXRef-Dart-llamadart",
+                         "versionInfo":  "0.23.1",
+                         "downloadLocation":  "https://pub.dev/packages/llamadart/versions/0.23.1",
+                         "licenseConcluded":  "MIT",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "logging",
+                         "SPDXID":  "SPDXRef-Dart-logging",
+                         "versionInfo":  "1.3.0",
+                         "downloadLocation":  "https://pub.dev/packages/logging/versions/1.3.0",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "markdown",
+                         "SPDXID":  "SPDXRef-Dart-markdown",
+                         "versionInfo":  "7.3.1",
+                         "downloadLocation":  "https://pub.dev/packages/markdown/versions/7.3.1",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "matcher",
+                         "SPDXID":  "SPDXRef-Dart-matcher",
+                         "versionInfo":  "0.12.20",
+                         "downloadLocation":  "https://pub.dev/packages/matcher/versions/0.12.20",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "material_color_utilities",
+                         "SPDXID":  "SPDXRef-Dart-material-color-utilities",
+                         "versionInfo":  "0.13.0",
+                         "downloadLocation":  "https://pub.dev/packages/material_color_utilities/versions/0.13.0",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "meta",
+                         "SPDXID":  "SPDXRef-Dart-meta",
+                         "versionInfo":  "1.19.0",
+                         "downloadLocation":  "https://pub.dev/packages/meta/versions/1.19.0",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "mime",
+                         "SPDXID":  "SPDXRef-Dart-mime",
+                         "versionInfo":  "2.0.0",
+                         "downloadLocation":  "https://pub.dev/packages/mime/versions/2.0.0",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "native_toolchain_c",
+                         "SPDXID":  "SPDXRef-Dart-native-toolchain-c",
+                         "versionInfo":  "0.17.6",
+                         "downloadLocation":  "https://pub.dev/packages/native_toolchain_c/versions/0.17.6",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "objective_c",
+                         "SPDXID":  "SPDXRef-Dart-objective-c",
+                         "versionInfo":  "9.3.0",
+                         "downloadLocation":  "https://pub.dev/packages/objective_c/versions/9.3.0",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "package_config",
+                         "SPDXID":  "SPDXRef-Dart-package-config",
+                         "versionInfo":  "2.2.0",
+                         "downloadLocation":  "https://pub.dev/packages/package_config/versions/2.2.0",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "package_info_plus",
+                         "SPDXID":  "SPDXRef-Dart-package-info-plus",
+                         "versionInfo":  "9.0.1",
+                         "downloadLocation":  "https://pub.dev/packages/package_info_plus/versions/9.0.1",
+                         "licenseConcluded":  "BSD-3-Clause",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "package_info_plus_platform_interface",
+                         "SPDXID":  "SPDXRef-Dart-package-info-plus-platform-interface",
+                         "versionInfo":  "3.2.1",
+                         "downloadLocation":  "https://pub.dev/packages/package_info_plus_platform_interface/versions/3.2.1",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "path",
+                         "SPDXID":  "SPDXRef-Dart-path",
+                         "versionInfo":  "1.9.1",
+                         "downloadLocation":  "https://pub.dev/packages/path/versions/1.9.1",
+                         "licenseConcluded":  "BSD-3-Clause",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "path_provider",
+                         "SPDXID":  "SPDXRef-Dart-path-provider",
+                         "versionInfo":  "2.1.5",
+                         "downloadLocation":  "https://pub.dev/packages/path_provider/versions/2.1.5",
+                         "licenseConcluded":  "BSD-3-Clause",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "path_provider_android",
+                         "SPDXID":  "SPDXRef-Dart-path-provider-android",
+                         "versionInfo":  "2.3.1",
+                         "downloadLocation":  "https://pub.dev/packages/path_provider_android/versions/2.3.1",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "path_provider_foundation",
+                         "SPDXID":  "SPDXRef-Dart-path-provider-foundation",
+                         "versionInfo":  "2.6.0",
+                         "downloadLocation":  "https://pub.dev/packages/path_provider_foundation/versions/2.6.0",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "path_provider_linux",
+                         "SPDXID":  "SPDXRef-Dart-path-provider-linux",
+                         "versionInfo":  "2.2.1",
+                         "downloadLocation":  "https://pub.dev/packages/path_provider_linux/versions/2.2.1",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "path_provider_platform_interface",
+                         "SPDXID":  "SPDXRef-Dart-path-provider-platform-interface",
+                         "versionInfo":  "2.1.2",
+                         "downloadLocation":  "https://pub.dev/packages/path_provider_platform_interface/versions/2.1.2",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "path_provider_windows",
+                         "SPDXID":  "SPDXRef-Dart-path-provider-windows",
+                         "versionInfo":  "2.3.0",
+                         "downloadLocation":  "https://pub.dev/packages/path_provider_windows/versions/2.3.0",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "percent_indicator",
+                         "SPDXID":  "SPDXRef-Dart-percent-indicator",
+                         "versionInfo":  "4.2.5",
+                         "downloadLocation":  "https://pub.dev/packages/percent_indicator/versions/4.2.5",
+                         "licenseConcluded":  "BSD-2-Clause",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "petitparser",
+                         "SPDXID":  "SPDXRef-Dart-petitparser",
+                         "versionInfo":  "7.0.2",
+                         "downloadLocation":  "https://pub.dev/packages/petitparser/versions/7.0.2",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "platform",
+                         "SPDXID":  "SPDXRef-Dart-platform",
+                         "versionInfo":  "3.1.6",
+                         "downloadLocation":  "https://pub.dev/packages/platform/versions/3.1.6",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "plugin_platform_interface",
+                         "SPDXID":  "SPDXRef-Dart-plugin-platform-interface",
+                         "versionInfo":  "2.1.8",
+                         "downloadLocation":  "https://pub.dev/packages/plugin_platform_interface/versions/2.1.8",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "pool",
+                         "SPDXID":  "SPDXRef-Dart-pool",
+                         "versionInfo":  "1.5.2",
+                         "downloadLocation":  "https://pub.dev/packages/pool/versions/1.5.2",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "posix",
+                         "SPDXID":  "SPDXRef-Dart-posix",
+                         "versionInfo":  "6.5.0",
+                         "downloadLocation":  "https://pub.dev/packages/posix/versions/6.5.0",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "pub_semver",
+                         "SPDXID":  "SPDXRef-Dart-pub-semver",
+                         "versionInfo":  "2.2.0",
+                         "downloadLocation":  "https://pub.dev/packages/pub_semver/versions/2.2.0",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "pubspec_parse",
+                         "SPDXID":  "SPDXRef-Dart-pubspec-parse",
+                         "versionInfo":  "1.5.0",
+                         "downloadLocation":  "https://pub.dev/packages/pubspec_parse/versions/1.5.0",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "shared_preferences",
+                         "SPDXID":  "SPDXRef-Dart-shared-preferences",
+                         "versionInfo":  "2.5.5",
+                         "downloadLocation":  "https://pub.dev/packages/shared_preferences/versions/2.5.5",
+                         "licenseConcluded":  "BSD-3-Clause",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "shared_preferences_android",
+                         "SPDXID":  "SPDXRef-Dart-shared-preferences-android",
+                         "versionInfo":  "2.4.23",
+                         "downloadLocation":  "https://pub.dev/packages/shared_preferences_android/versions/2.4.23",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "shared_preferences_foundation",
+                         "SPDXID":  "SPDXRef-Dart-shared-preferences-foundation",
+                         "versionInfo":  "2.5.6",
+                         "downloadLocation":  "https://pub.dev/packages/shared_preferences_foundation/versions/2.5.6",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "shared_preferences_linux",
+                         "SPDXID":  "SPDXRef-Dart-shared-preferences-linux",
+                         "versionInfo":  "2.4.1",
+                         "downloadLocation":  "https://pub.dev/packages/shared_preferences_linux/versions/2.4.1",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "shared_preferences_platform_interface",
+                         "SPDXID":  "SPDXRef-Dart-shared-preferences-platform-interface",
+                         "versionInfo":  "2.4.2",
+                         "downloadLocation":  "https://pub.dev/packages/shared_preferences_platform_interface/versions/2.4.2",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "shared_preferences_web",
+                         "SPDXID":  "SPDXRef-Dart-shared-preferences-web",
+                         "versionInfo":  "2.4.3",
+                         "downloadLocation":  "https://pub.dev/packages/shared_preferences_web/versions/2.4.3",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "shared_preferences_windows",
+                         "SPDXID":  "SPDXRef-Dart-shared-preferences-windows",
+                         "versionInfo":  "2.4.1",
+                         "downloadLocation":  "https://pub.dev/packages/shared_preferences_windows/versions/2.4.1",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "shelf",
+                         "SPDXID":  "SPDXRef-Dart-shelf",
+                         "versionInfo":  "1.4.2",
+                         "downloadLocation":  "https://pub.dev/packages/shelf/versions/1.4.2",
+                         "licenseConcluded":  "BSD-3-Clause",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "shelf_web_socket",
+                         "SPDXID":  "SPDXRef-Dart-shelf-web-socket",
+                         "versionInfo":  "2.0.1",
+                         "downloadLocation":  "https://pub.dev/packages/shelf_web_socket/versions/2.0.1",
+                         "licenseConcluded":  "BSD-3-Clause",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "sky_engine",
+                         "SPDXID":  "SPDXRef-Dart-sky-engine",
+                         "versionInfo":  "sdk",
+                         "downloadLocation":  "NOASSERTION",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "source_gen",
+                         "SPDXID":  "SPDXRef-Dart-source-gen",
+                         "versionInfo":  "1.5.0",
+                         "downloadLocation":  "https://pub.dev/packages/source_gen/versions/1.5.0",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "source_helper",
+                         "SPDXID":  "SPDXRef-Dart-source-helper",
+                         "versionInfo":  "1.3.5",
+                         "downloadLocation":  "https://pub.dev/packages/source_helper/versions/1.3.5",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "source_span",
+                         "SPDXID":  "SPDXRef-Dart-source-span",
+                         "versionInfo":  "1.10.2",
+                         "downloadLocation":  "https://pub.dev/packages/source_span/versions/1.10.2",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "stack_trace",
+                         "SPDXID":  "SPDXRef-Dart-stack-trace",
+                         "versionInfo":  "1.12.1",
+                         "downloadLocation":  "https://pub.dev/packages/stack_trace/versions/1.12.1",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "stream_channel",
+                         "SPDXID":  "SPDXRef-Dart-stream-channel",
+                         "versionInfo":  "2.1.4",
+                         "downloadLocation":  "https://pub.dev/packages/stream_channel/versions/2.1.4",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "stream_transform",
+                         "SPDXID":  "SPDXRef-Dart-stream-transform",
+                         "versionInfo":  "2.1.1",
+                         "downloadLocation":  "https://pub.dev/packages/stream_transform/versions/2.1.1",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "string_scanner",
+                         "SPDXID":  "SPDXRef-Dart-string-scanner",
+                         "versionInfo":  "1.4.1",
+                         "downloadLocation":  "https://pub.dev/packages/string_scanner/versions/1.4.1",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "term_glyph",
+                         "SPDXID":  "SPDXRef-Dart-term-glyph",
+                         "versionInfo":  "1.2.2",
+                         "downloadLocation":  "https://pub.dev/packages/term_glyph/versions/1.2.2",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "test_api",
+                         "SPDXID":  "SPDXRef-Dart-test-api",
+                         "versionInfo":  "0.7.12",
+                         "downloadLocation":  "https://pub.dev/packages/test_api/versions/0.7.12",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "timing",
+                         "SPDXID":  "SPDXRef-Dart-timing",
+                         "versionInfo":  "1.0.2",
+                         "downloadLocation":  "https://pub.dev/packages/timing/versions/1.0.2",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "typed_data",
+                         "SPDXID":  "SPDXRef-Dart-typed-data",
+                         "versionInfo":  "1.4.0",
+                         "downloadLocation":  "https://pub.dev/packages/typed_data/versions/1.4.0",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "vector_math",
+                         "SPDXID":  "SPDXRef-Dart-vector-math",
+                         "versionInfo":  "2.4.4",
+                         "downloadLocation":  "https://pub.dev/packages/vector_math/versions/2.4.4",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "vm_service",
+                         "SPDXID":  "SPDXRef-Dart-vm-service",
+                         "versionInfo":  "15.1.0",
+                         "downloadLocation":  "https://pub.dev/packages/vm_service/versions/15.1.0",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "wakelock_plus",
+                         "SPDXID":  "SPDXRef-Dart-wakelock-plus",
+                         "versionInfo":  "1.5.2",
+                         "downloadLocation":  "https://pub.dev/packages/wakelock_plus/versions/1.5.2",
+                         "licenseConcluded":  "BSD-3-Clause",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "wakelock_plus_platform_interface",
+                         "SPDXID":  "SPDXRef-Dart-wakelock-plus-platform-interface",
+                         "versionInfo":  "1.5.0",
+                         "downloadLocation":  "https://pub.dev/packages/wakelock_plus_platform_interface/versions/1.5.0",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "watcher",
+                         "SPDXID":  "SPDXRef-Dart-watcher",
+                         "versionInfo":  "1.2.1",
+                         "downloadLocation":  "https://pub.dev/packages/watcher/versions/1.2.1",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "web",
+                         "SPDXID":  "SPDXRef-Dart-web",
+                         "versionInfo":  "1.1.1",
+                         "downloadLocation":  "https://pub.dev/packages/web/versions/1.1.1",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "web_socket",
+                         "SPDXID":  "SPDXRef-Dart-web-socket",
+                         "versionInfo":  "1.0.1",
+                         "downloadLocation":  "https://pub.dev/packages/web_socket/versions/1.0.1",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "web_socket_channel",
+                         "SPDXID":  "SPDXRef-Dart-web-socket-channel",
+                         "versionInfo":  "3.0.3",
+                         "downloadLocation":  "https://pub.dev/packages/web_socket_channel/versions/3.0.3",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "win32",
+                         "SPDXID":  "SPDXRef-Dart-win32",
+                         "versionInfo":  "5.15.0",
+                         "downloadLocation":  "https://pub.dev/packages/win32/versions/5.15.0",
+                         "licenseConcluded":  "BSD-3-Clause",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "xdg_directories",
+                         "SPDXID":  "SPDXRef-Dart-xdg-directories",
+                         "versionInfo":  "1.1.0",
+                         "downloadLocation":  "https://pub.dev/packages/xdg_directories/versions/1.1.0",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "xml",
+                         "SPDXID":  "SPDXRef-Dart-xml",
+                         "versionInfo":  "6.6.1",
+                         "downloadLocation":  "https://pub.dev/packages/xml/versions/6.6.1",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     },
+                     {
+                         "name":  "yaml",
+                         "SPDXID":  "SPDXRef-Dart-yaml",
+                         "versionInfo":  "3.1.3",
+                         "downloadLocation":  "https://pub.dev/packages/yaml/versions/3.1.3",
+                         "licenseConcluded":  "NOASSERTION",
+                         "filesAnalyzed":  false
+                     }
+                 ]
+}
