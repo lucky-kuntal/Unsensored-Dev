@@ -46,17 +46,19 @@ jobs:
           cache: true
       - run: flutter pub get
       - name: Build Android ARM64 release APK
-        run: flutter build apk --release --split-per-abi --target-platform android-arm64
+        run: |
+          flutter build apk --release --split-per-abi --target-platform android-arm64
+          cp build/app/outputs/flutter-apk/app-arm64-v8a-release.apk build/app/outputs/flutter-apk/Unsensored-Dev-android-arm64.apk
       - name: Generate SHA-256 checksum
         run: |
           cd build/app/outputs/flutter-apk
-          sha256sum app-arm64-v8a-release.apk > app-arm64-v8a-release.apk.sha256
+          sha256sum Unsensored-Dev-android-arm64.apk > Unsensored-Dev-android-arm64.apk.sha256
       - uses: actions/upload-artifact@v4
         with:
           name: unsensored-dev-android-arm64
           path: |
-            build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
-            build/app/outputs/flutter-apk/app-arm64-v8a-release.apk.sha256
+            build/app/outputs/flutter-apk/Unsensored-Dev-android-arm64.apk
+            build/app/outputs/flutter-apk/Unsensored-Dev-android-arm64.apk.sha256
 
   build_windows_x64:
     needs: analyze_and_test
